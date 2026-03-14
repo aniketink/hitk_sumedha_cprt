@@ -1,0 +1,29 @@
+{
+    "name": "facinet-sdk",
+    "version": "1.0.0",
+    "description": "SDK for interacting with the ArtChain copyright verification platform — verify file hashes, retrieve certificates, and register intellectual property on the Ethereum blockchain.",
+    "main": "src/index.js",
+    "type": "module",
+    "scripts": {
+        "test": "node --experimental-vm-modules test/sdk.test.js"
+    },
+    "keywords": [
+        "artchain",
+        "copyright",
+        "blockchain",
+        "ethereum",
+        "nft",
+        "ai",
+        "verification",
+        "certificate"
+    ],
+    "author": "ArtChain Team",
+    "license": "MIT",
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/artchain/facinet-sdk"
+    },
+    "engines": {
+        "node": ">=18.0.0"
+    }
+}
